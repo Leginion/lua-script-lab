@@ -1,6 +1,10 @@
-# Lua54 Logic Test Framework
+# Lua Script Lab
 
-A general-purpose **Lua 5.4 logic testing framework** repository.
+This is a repo full of AI-generated codes.
+
+## Test-Driven
+
+This repo uses Codex & Unit Test for AI based development, base on Lua 5.4.
 
 It provides:
 
